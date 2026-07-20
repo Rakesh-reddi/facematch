@@ -1,0 +1,33 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Dependencies / build (future apps)
+node_modules/
+.dart_tool/
+build/
+dist/
+coverage/
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Large local artifacts
+*.pt
+*.onnx
+*.safetensors
